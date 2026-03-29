@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+<html style="max-width: 600px; margin: auto; position: relative; font-size: 158.562px;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=0">
+	<meta name="format-detection" content="telephone=no">
+	<title>验证结果</title>
+	<script type="text/javascript" src="./验证结果_files/jweixin-1.2.0.js.下载"></script>
+	<link href="./验证结果_files/reset.css" rel="stylesheet">
+	<link href="./验证结果_files/main.css" rel="stylesheet">
+	<style>
+		img {
+			/* 禁止选择 */
+			user-select: none;
+			-webkit-user-select: none;
+			-moz-user-select: none;
+			-ms-user-select: none;
+
+			/* 禁止拖动 */
+			-webkit-user-drag: none;
+			-khtml-user-drag: none;
+			-moz-user-drag: none;
+			-o-user-drag: none;
+
+			/* 禁止长按菜单 */
+			-webkit-touch-callout: none;
+
+			/* 防止上下文菜单 */
+			/*pointer-events: none; !* 谨慎使用，会禁用所有点击事件 *!*/
+		}
+
+		.container {
+			padding-bottom:120px;
+			box-sizing: border-box;
+		}
+
+		.report-head {
+			width: 100%;
+			height: 61px;
+			background: #ffffff;
+			padding-left: 0;
+		}
+
+		.rectangle-head {
+			height: 0;
+		}
+
+		.result-report {
+			margin: 0 !important;
+		}
+
+		/*.ngtc-fixed-download {*/
+		/*	position: fixed;*/
+		/*	bottom: 0;*/
+		/*	left: 0;*/
+		/*	width: 100%;*/
+		/*	height: 64px;*/
+		/*	background: #efefef;*/
+		/*}*/
+
+		/*.ngtc-fixed-download img {*/
+		/*	width: 100%;*/
+		/*	height: 100%;*/
+		/*}*/
+
+		.ngtc-fixed-download{
+			position:fixed;
+			z-index: 9999;
+			bottom:0;
+			left:0;
+			width:100%;
+			height:60px;
+			background:#efefef;
+			padding:12px 20px 12px 70px;
+			box-sizing: border-box;
+		}
+		.ngtc-fixed-download img{
+			width:45px;
+			height:44.5px;
+			position:absolute;
+			left:15px;
+			top:8px;
+		}
+		.ngtc-fixed-download h3{
+			font-size:16px;
+			line-height:20px;
+		}
+		.ngtc-fixed-download a{
+			font-size:16px;
+			color:#206bf5;
+			position:absolute;
+			right:20px;
+			line-height:60px;
+			top:0;
+		}
+		.ngtc-fixed-download div{
+			font-size:13px;
+		}
+
+		.btnBox {
+			width: 100%;
+			height: 48px;
+			position: relative;
+			margin: 10px 0 20px;
+		}
+
+		.btnBox .btnBg {
+			width: 100%;
+			height: auto;
+			position: absolute;
+		}
+
+		.btnBox .btn {
+			width: 72px;
+			height: 32px;
+			position: absolute;
+			top: 8px;
+			right: 5px;
+		}
+
+		.btnBox div {
+			font-size: 0.55rem;
+			font-family: PingFangSC-Semibold, PingFang SC;
+			color: rgba(255, 255, 255, 1);
+			line-height: 20px;
+			position: absolute;
+			top: 14px;
+			left: 18px;
+		}
+
+		.btnBox span {
+			width: 64px;
+			font-size: 12px;
+			color: rgba(255, 255, 255, 1);
+			line-height: 20px;
+			position: absolute;
+			top: 13px;
+			right: 18px;
+		}
+
+		.corner-mark {
+			display: inline-block;
+			position: relative;
+			padding: 0 6px;
+			margin: 0 2px;
+		}
+
+		.corner-mark::before {
+			content: '';
+			width: 3px;
+			height: 3px;
+			border-left: 1px solid #000;
+			border-top: 1px solid #000;
+			position: absolute;
+			top: 1px;
+			left: 2px;
+		}
+
+		.corner-mark::after {
+			content: '';
+			width: 3px;
+			height: 3px;
+			border-right: 1px solid #000;
+			border-bottom: 1px solid #000;
+			position: absolute;
+			bottom: 1px;
+			right: 1px;
+		}
+		.check_cer_div {
+	       	margin-top: 15px;
+		}
+	</style>
+</head>
+<body oncontextmenu="return false">
+	<div class="container">
+		<!--头部视频-->
+		<!-- <div th:if="${result.publicity['type']} and ${result.isElecCert eq '1'}" class="top-video">
+				<span th:if="${result.publicity['type']} eq 'video'">
+					<video th:src="${result.publicity['url']}" id="Video" loop class="jewelry-video" poster="${result.videoCover['url']}"></video>
+					<div class="video-mask"></div>
+				</span>
+				<span th:if="${result.publicity['type']} eq 'image'">
+					<img th:src="static/picture/${result.publicity['url']}" class="top-image">
+				</span>
+			</div> -->
+
+		<!--验证报告-->
+		<div class="result-report">
+			<!-- <div class="report-title">证书<i>Certificate</i>
+					<div class="top-imgs" th:each="topImg:${result.topImgs}" style="text-align:center;float:right;display:none;">
+						<img th:src="static/picture/7152e4dd760d4713ac5f92fb8b519904.gif" style="display:inline">
+					</div>
+				</div> -->
+			<!-- <svg class="rectangle-head"></svg>-->
+			<div class="report-content">
+				<div class="report-head">
+					<img src="./验证结果_files/top.png" alt="">
+				</div>
+				<div class="report-main">
+					<!-- TODO 珠宝图 -->
+					<div style="position: relative;box-sizing: border-box;border: 0;margin-top: 10px;">
+						<div id="cert_img_bg" style="width: 100%;height: 100%;position: absolute;background-size: cover;background-position: center;background-image: url(&#39;static/images/ngtc.jpg&#39;);"></div>
+						<img id="cert_img" src="./验证结果_files/2.jpg" onerror="this.src=&#39;/images/NGTC-empty.png&#39;">
+					</div>
+					<!--					<div class="check_cer_div" th:if="${result.isDigitalCert} eq '1'" style="margin-top: 10px;">-->
+<!--						<img src="static/picture/check_cer.png">-->
+<!--					</div>-->
+					<!--<div class="btnBox">
+						<img class="btnBg" src="static/picture/btnbgall.png" alt="">
+						<img class="btn" src="static/picture/btn.png" alt="">
+						<div>浪潮质量链数据公共服务平台 </div>
+						<div>由浪潮质量链公共服务平台提供数据存证</div>
+						<a th:href="${result.bct}"><span>&nbsp;</span></a>
+					</div>-->
+					<!---------------------------------------------------------------------------------修改--------------------------------------------------------------------------------------------------------->
+
+					<div class="report-items showMore">
+						
+						<div class="report-item">
+							<div class="item-left">
+								<span>样品编号</span>
+								<p>Number</p>
+							</div>
+							<div class="item-right">
+						    	
+                            	<p>
+                               		<a>HTY0142</a>
+                        		</p>
+							</div>
+						</div>
+						<div class="report-item">
+							<div class="item-left">
+								<span>检测结论</span>
+								<p>Conclusion</p>
+							</div>
+							<div class="item-right">
+						    	<p><a>和田玉（山料）</a></p>
+                            	
+							</div>
+						</div>
+						<div class="report-item">
+							<div class="item-left">
+								<span>总质量</span>
+								<p>Total Mass</p>
+							</div>
+							<div class="item-right">
+						    	
+                            	<p>
+                               		<a>22.10g</a>
+                        		</p>
+							</div>
+						</div>
+						<div class="report-item">
+							<div class="item-left">
+								<span>形状</span>
+								<p>Shape</p>
+							</div>
+							<div class="item-right">
+						    	
+                            	<p>
+                               		<a>原石</a>
+                        		</p>
+							</div>
+						</div>
+						<div class="report-item">
+							<div class="item-left">
+								<span>颜色</span>
+								<p>Color</p>
+							</div>
+							<div class="item-right">
+						    	
+                            	<p>
+                               		<a>褐黄</a>
+                        		</p>
+							</div>
+						</div>
+						<div class="report-item">
+							<div class="item-left">
+								<span>放大检查</span>
+								<p>Magnification</p>
+							</div>
+							<div class="item-right">
+						    	
+                            	<p>
+                               		<a>纤维交织结构</a>
+                        		</p>
+							</div>
+						</div>
+						<div class="report-item">
+							<div class="item-left">
+								<span></span>
+								<p></p>
+							</div>
+							<div class="item-right">
+						    	
+                            	<p>
+                               		<a>见和田玉子料特征</a>
+                        		</p>
+							</div>
+						</div>
+						<div class="report-item">
+							<div class="item-left">
+								<span>贵金属检测</span>
+								<p>Precious Metal</p>
+							</div>
+							<div class="item-right">
+						    	
+                            	<p>
+                               		<a>--</a>
+                        		</p>
+							</div>
+						</div>
+						<div class="report-item">
+							<div class="item-left">
+								<span>备注</span>
+								<p>Remarks</p>
+							</div>
+							<div class="item-right">
+						    	
+                            	<p>
+                               		<a>和田玉子料 N1（见背书）</a>
+                        		</p>
+							</div>
+						</div>
+		
+						<div class="report-item">
+							<div class="item-left">
+								<span>厂家货号</span>
+								<p>Item (Manufactory)</p>
+							</div>
+							<div class="item-right">
+						    	
+                            	<p>
+                               		<a>--</a>
+                        		</p>
+							</div>
+						</div>
+						<div class="report-item">
+							<div class="item-left">
+								<span>校验编码</span>
+								<p>Verification Code</p>
+							</div>
+							<div class="item-right">
+						    	
+                            	<p>
+                               		<a>72939444</a>
+                        		</p>
+							</div>
+						</div>
+						<div class="report-item">
+							<div class="item-left">
+								<span>检测依据</span>
+								<p>Normative References</p>
+							</div>
+							<div class="item-right">
+						    	
+                            	<p>
+                               		<a>GB/T 16552;GB/T 16553;</a>
+                        		</p>
+							</div>
+						</div>
+						<!-- <div th:if="${result.isElecCert eq '1'}" class="report-item">
+							<div class="item-left">
+								<span>地址</span>
+							</div>
+							<div class="item-right">
+								<p th:text=${result.address}></p>
+							</div>
+						</div>
+						<div th:if="${result.isElecCert eq '1'}" class="report-item">
+							<div class="item-left">
+								<span>电话</span>
+							</div>
+							<div class="item-right">
+								<p>010-58276000</p>
+							</div>
+						</div> -->
+					</div>
+					<div class="rectangle-text-rectangle">
+						<svg class="rectangle"></svg>
+						<span>所用标准为检测时间现行有效版本</span>
+					</div>
+					<!-- <img class="img-zhang" style="width: 35%;height: auto;position: absolute;right: 8px;transform: rotate(-15deg);z-index: 100;top: 8px;" src="static/picture/zhang.png" /> -->
+				</div>
+				<!---------------------------------------------------------------------------------修改--------------------------------------------------------------------------------------------------------->
+
+				<div class="view-more" id="viewMore" style="display: none;">
+					<p>展开查看更多</p>
+					<div class="down-arrow" style="margin: 4px;"></div>
+				</div>
+				<div class="view-more" id="viewLitter" style="display: none;">
+					<p>收起</p>
+					<div class="down-up"></div>
+				</div>
+			</div>
+		</div>
+
+		<!-- <div class="result-report" th:if="${result.merStory} and ${result.isElecCert eq '1'}"> -->
+		<!--珠宝故事-->
+		<!-- <div class="link-content">
+		            <div class="link-title">
+		                <div>珠宝故事<i>Jewelry story</i> <a th:href="@{/page/moreStory(certNo=${result.cerInfo.no})}" style="float:right;">更多</a></div>
+		            </div>
+		            <a class="jewelry-item" th:href="${result.merStory.link}">
+		                <div class="jewelry-head">
+		                    <img th:src="static/picture/${result.merstory.logo}">
+		                    <div class="right-arrow"></div>
+		                    <span th:text="${result.merStory.merName}" style="overflow: hidden;text-overflow:ellipsis;white-space: nowrap;"></span>
+		                    <p th:text="${result.merStory.favNum} + '  人也喜欢'"></p>
+		                </div>
+		                <img th:src="static/picture/${result.merstory.reject}" class="jewelry-img">
+		                <div class="jewelry-info" th:text="${result.merStory.title}">卡地亚颂扬一切形式的恒久真爱以及不变承诺。</div>
+		                <div class="jewelry-bottom">
+		                    <span th:text="${result.merStory.createDate}+ '  发布'"></span>
+		                    <div class="icon-view-div">
+		                    <span class="icon-view"></span><span class="icon-text" th:text="${result.merStory.pv}">89489</span>
+		                    </div>
+		                </div>
+		            </a>
+		        </div> -->
+		<!-- </div> -->
+
+		<div class="ngtc-fixed-download" onclick="goBst()" style="max-width: 600px;margin: auto;right: 0;bottom:60px;">
+			<img src="./验证结果_files/ngtc-bst.jpg" style="width: 100%;height: 100%;left: 0;right: 0;top: 0;">
+		</div>
+
+		<div class="ngtc-fixed-download" onclick="goDownload()" style="max-width: 600px;margin: auto;right: 0;">
+			<img src="./验证结果_files/icon_fixed_download.png">
+			<h3>珠宝国检</h3>
+			<div>珠宝的<div class="corner-mark">芯</div>事，我知道</div>
+			<a>立即下载</a>
+		</div>
+
+
+	</div>
+	<script src="./验证结果_files/jquery.js.下载"></script>
+	<script src="./验证结果_files/rem.js.下载"></script>
+	<script>
+		var iosDownLoad = "https:\/\/itunes.apple.com\/cn\/app\/id1467860973";
+		var androiDownLoad = "https:\/\/a.app.qq.com\/o\/simple.jsp?pkgname=com.hxd.ngtc";
+		$(function () {
+			$('.report-items').addClass('showMore');
+			$('#viewMore').hide();
+			$('#viewLitter').hide();
+			var f = getQueryVariable("f");
+			if(f==="BST"){
+				$('.ngtc-fixed-download').hide();
+			}
+			// /*是否显示查看更多的判断  获取数据后渲染完毕再执行*/
+			// $('#viewLitter').hide();
+			// if ($('.report-items .report-item').length > 5) {
+			// 	$('#viewMore').show()
+			// }
+			//
+			// $('#viewMore').on('click', function () {
+			// 	$('.report-items').addClass('showMore')
+			// 	$('#viewMore').hide();
+			// 	$('#viewLitter').show();
+			// })
+			//
+			// $('#viewLitter').on('click', function () {
+			// 	$('.report-items').removeClass('showMore')
+			// 	$('#viewMore').show();
+			// 	$('#viewLitter').hide();
+			// })
+
+			$('#cert_img').click(function () {
+				var path = $(this).prop("src");
+				var imgArray = [];
+				imgArray.push(path);
+				wx.previewImage({
+					current: path, // 当前显示图片的http链接
+					urls: imgArray // 需要预览的图片http链接列表
+				});
+			})
+			var certNo = "6e896a916704e68685644a3a0e5980ba";
+			$('.check_cer_div').click(function(){
+				window.location.href= "./checkPdf?certNo="+certNo;
+			})
+		})
+
+		/*判断操作系统跳转*/
+		function goDownload() {
+			if(/(iPhone|iPad|iPod|iOS)/i.test(navigator.userAgent)) { //判断iPhone|iPad|iPod|iOS
+				window.location.href = iosDownLoad;
+			} else if(/(Android)/i.test(navigator.userAgent)) { //判断Android
+				// window.location.href = androiDownLoad;
+				window.location.href = "https://ecard.ngtc.com.cn/page/detail-cer-digit";
+			} else { //pc
+				//window.location.href = "http://sj.qq.com/myapp/detail.htm?apkName=com.hxd.lease";
+			};
+		}
+
+		function getQueryVariable(variable) {
+			var query = window.location.search.substring(1);
+			var vars = query.split("&");
+			for (var i = 0; i < vars.length; i++) {
+				var pair = vars[i].split("=");
+				if (pair[0] == variable) { return pair[1]; }
+			}
+			return (false);
+		}
+
+		function goSzzs() {
+			var c = getQueryVariable("c");
+			var v = getQueryVariable("v");
+			var url = "weixin://dl/business/?appid=wx298021db220608e2&path=pages/indexPage/index/index&query=";
+			var query = "qrCodeChannel=NGTC-YZJG01&source_c="+c+"&source_v="+v;
+			window.location.href = url + encodeURIComponent(query);
+		}
+
+		function goBst() {
+			var c = getQueryVariable("c");
+			var v = getQueryVariable("v");
+			var url = "weixin://dl/business/?appid=wx896acec9d8a4789b&path=pages/index/index&query=";
+			var query = "promotionCode=NGTC-ZSCX-BST&source_c="+c+"&source_v="+v;
+			window.location.href = url + encodeURIComponent(query);
+		}
+	</script>
+
+
+
+</body></html>
